@@ -1,17 +1,15 @@
-<div align="center">
+<p align="center"><img src="./portrait.svg" width="480" alt="Retrato em ASCII de Caio Sampaio"></p>
 
-<img src="./stats.svg" width="640" alt="Terminal window showing live GitHub stats">
+<p align="center"><img src="./stats.svg" width="640" alt="Terminal window showing live GitHub stats"></p>
 
-</div>
 
 ```console
 caio@london:~$ whoami
-Caio Sanfelice: photographer and image-maker, now also writing code
+Caio Sampaio: graphic designer transitioning into front-end development and UX
 
 caio@london:~$ cat about.txt
-MA graduate, London College of Communication.
-Photography, creative direction and set production as one practice.
-Building websites by hand (and with AI, openly).
+Experienced graphic designer based in London.
+Learning to build responsive websites with a focus on UX.
 
 caio@london:~$ ls stack/
 html/  css/  javascript/  bootstrap/
@@ -21,13 +19,13 @@ html/  css/  javascript/  bootstrap/
 
 | project | what it is |
 |---|---|
-| [`sanfelicestudio`](https://github.com/caiohsampaio87/sanfelicestudio) | Portfolio site for my London studio. [live ↗](https://sanfelice-studio.caio-h-sampaio.workers.dev/) |
+| [`sanfelicestudio`](https://github.com/caiohsampaio87/sanfelicestudio) | Portfolio website for a London studio. [live ↗](https://sanfelice-studio.caio-h-sampaio.workers.dev/) |
 | [`queen-of-tarts`](https://github.com/caiohsampaio87/queen-of-tarts) | Website for a café and bakery in Docklands, Dublin |
 | [`boardwalk-games`](https://github.com/caiohsampaio87/boardwalk-games) | HTML and CSS site |
 
 ```console
 caio@london:~$ echo $STATUS
-open to shoots, sets and collaborations ✱
+open to front-end and UX opportunities and collaborations ✱
 ```
 
-[studio](https://sanfelice-studio.caio-h-sampaio.workers.dev/) · [instagram](https://www.instagram.com/sanfelicecaio/)
+
