@@ -1,4 +1,4 @@
-<p align="center"><img src="./portrait.svg" width="480" alt="Retrato em ASCII de Caio Sampaio"></p>
+
 
 ```console
 caio@london:~$ whoami
