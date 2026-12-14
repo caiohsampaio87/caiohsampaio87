@@ -1,8 +1,5 @@
 <p align="center"><img src="./portrait.svg" width="480" alt="Retrato em ASCII de Caio Sampaio"></p>
 
-<p align="center"><img src="./stats.svg" width="640" alt="Terminal window showing live GitHub stats"></p>
-
-
 ```console
 caio@london:~$ whoami
 Caio Sampaio: graphic designer transitioning into front-end development and UX
